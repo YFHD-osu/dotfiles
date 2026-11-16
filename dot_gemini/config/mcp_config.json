@@ -37,6 +37,21 @@
       "command": "uvx",
       "disabled": true,
       "enabled": false
+    },
+    "3dsmax": {
+      "command": "C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe",
+      "args": [
+        "-m",
+        "maxmcp.server"
+      ],
+      "disabled": true,
+      "enabled": false
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "disabled": true,
+      "enabled": false
     }
   }
 }
