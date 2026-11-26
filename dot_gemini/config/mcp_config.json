@@ -1,5 +1,14 @@
 {
   "mcpServers": {
+    "3dsmax": {
+      "args": [
+        "-m",
+        "maxmcp.server"
+      ],
+      "command": "C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe",
+      "disabled": true,
+      "enabled": false
+    },
     "anymd-mcp": {
       "args": [
         "-y",
@@ -8,6 +17,21 @@
       "command": "npx",
       "disabled": true,
       "enabled": false
+    },
+    "chrome-devtools": {
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--headless",
+        "--isolated",
+        "--chrome-arg=--disable-gpu",
+        "--chrome-arg=--blink-settings=imagesEnabled=false"
+      ],
+      "command": "npx",
+      "enabled": false
+    },
+    "deepwiki": {
+      "url": "https://mcp.deepwiki.com/mcp"
     },
     "docx-mcp": {
       "args": [
@@ -35,21 +59,6 @@
         "ppt_mcp_server"
       ],
       "command": "uvx",
-      "disabled": true,
-      "enabled": false
-    },
-    "3dsmax": {
-      "command": "C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe",
-      "args": [
-        "-m",
-        "maxmcp.server"
-      ],
-      "disabled": true,
-      "enabled": false
-    },
-    "chrome-devtools": {
-      "command": "npx",
-      "args": ["-y", "chrome-devtools-mcp@latest"],
       "disabled": true,
       "enabled": false
     }

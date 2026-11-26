@@ -53,5 +53,14 @@
         "NTUT_SEMESTER": "latest"
       }
     }
-  }
+  },
+  "plugins": [
+      {
+        "package": "opencode-auto-resume",
+        "options": {
+          "chunkTimeoutMs": 180000,
+          "maxRetries": 3
+        }
+      }
+    ]
 }
