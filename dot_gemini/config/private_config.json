@@ -1,4 +1,13 @@
 {
+  "plugins": {
+    "chrome-devtools-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.10.1"
+      }
+    }
+  },
   "userSettings": {
     "remoteControlHostname": "yfhd-laptop-super-eclipse",
     "themeMode": "THEME_MODE_INHERIT"

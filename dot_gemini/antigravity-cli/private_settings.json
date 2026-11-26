@@ -1,5 +1,4 @@
 {
-  "agentMode": "auto",
   "allowNonWorkspaceAccess": true,
   "artifactReviewPolicy": "agent-decides",
   "colorScheme": "tokyo night",

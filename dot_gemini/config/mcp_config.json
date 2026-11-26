@@ -1,40 +1,55 @@
 {
   "mcpServers": {
     "codeindex": {
-      "args": ["-y", "@munhq/codeindex"],
       "command": "npx",
-      "disabled": true,
-      "enabled": false
+      "args": [
+        "-y", 
+        "@munhq/codeindex"
+      ]
     },
     "anymd": {
-      "args": ["-y", "@sylphx/anymd"],
       "command": "npx",
-      "disabled": true,
-      "enabled": false
+      "args": [
+        "-y", 
+        "@sylphx/anymd"
+      ]
     },
     "docx": {
-      "args": ["-y", "@knorq/docx-mcp-server"],
       "command": "npx",
-      "disabled": true,
-      "enabled": false
+      "args": [
+        "-y", 
+        "@knorq/docx-mcp-server"
+      ]
     },
     "ppt": {
+      "command": "uvx",
       "args": [
         "--from",
         "office-powerpoint-mcp-server",
         "--with",
         "mcp\u003c2",
         "ppt_mcp_server"
-      ],
-      "command": "uvx",
-      "disabled": true,
-      "enabled": false
+      ]
     },
     "drawio": {
-      "args": ["@drawio/mcp"],
       "command": "npx",
-      "disabled": true,
-      "enabled": false
+      "args": [
+        "@drawio/mcp"
+      ]
+    },
+    "3dsmax": {
+      "command": "C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe",
+      "args": [
+        "-m",
+        "maxmcp.server"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "chrome-devtools-mcp@latest"
+      ]
     }
   }
 }

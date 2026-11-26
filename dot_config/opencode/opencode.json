@@ -11,6 +11,7 @@
     }
   },
   "mcp": {
+  "3dsmax-mcp": {"type": "local", "command": ["C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe", "-m", "maxmcp.server"], "enabled": true},
     "pdf-mcp": {
       "type": "local",
       // Or ["bun", "x", "my-mcp-command"]
@@ -39,14 +40,12 @@
       ],
       "enabled": false
     },
-    "ntut-mcp": {
+    "touchdesigner": {
       "type": "local",
       "command": [
-        "uv",
-        "--directory",
-        "/home/yfhd/Desktop/istudty_mcp",
-        "run",
-        "ntut-mcp"
+        "npx",
+        "-y",
+        "touchdesigner-mcp-server@latest"
       ],
       "enabled": false,
       "environment": {
