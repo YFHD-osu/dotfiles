@@ -1,0 +1,70 @@
+{
+  "mcpServers": {
+    "codeindex": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@munhq/codeindex"
+      ]
+    },
+    {{- if eq .chezmoi.os "windows" }}
+    "3dsmax": {
+      "command": "C:\\Program Files\\3dsmax-mcp\\runtime\\python.exe",
+      "args": [
+        "-m",
+        "maxmcp.server"
+      ]
+    },
+    {{- else }}
+    {{- end }}
+    "anymd": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@sylphx/anymd"
+      ]
+    },
+    "docx": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@knorq/docx-mcp-server"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--no-usage-statistics",
+    {{- if eq .chezmoi.hostname "arch-server" }}
+        "--headless",
+        "--isolated",
+        "--chrome-arg=--disable-gpu",
+        "--chrome-arg=--blink-settings=imagesEnabled=false"
+    {{- else }}
+        "--autoConnect"
+    {{- end }}
+      ]
+    },
+    "deepwiki": {
+      "url": "https://mcp.deepwiki.com/mcp"
+    },
+    "ppt": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "office-powerpoint-mcp-server",
+        "--with",
+        "mcp\u003c2",
+        "ppt_mcp_server"
+      ]
+    },
+    "drawio": {
+      "command": "npx",
+      "args": [
+        "@drawio/mcp"
+      ]
+    }
+  }
+}

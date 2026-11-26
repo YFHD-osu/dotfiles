@@ -1,5 +1,6 @@
 {
   "allowNonWorkspaceAccess": true,
+  "altScreenMode": "always",
   "artifactReviewPolicy": "agent-decides",
   "colorScheme": "tokyo night",
   "copyOnSelect": false,
@@ -42,7 +43,12 @@
     "/home/yfhd/.config/waybar",
     "C:\\Users\\YFHD\\Desktop\\personal-image-hub",
     "C:\\Users\\YFHD",
-    "/home/yfhd/Document/personal-image-hub"
+    "/home/yfhd/Document/personal-image-hub",
+    "/home/yfhd/Document/image-labeler",
+    "/mnt/service_120G/mc-server",
+    "/home/yfhd/Documents/personal-image-hub",
+    "/home/yfhd/Documents/backup-scripts/mc-server",
+    "/home/yfhd/Documents/appr-cart"
   ],
   "verbosity": "low",
   "voice": {
