@@ -1,0 +1,30 @@
+{{- $raw := includeTemplate "mcp_servers.json.tmpl" (dict "chezmoi" .chezmoi "client" "opencode") | fromJson -}}
+{{- $opencodeMcp := dict -}}
+{{- range $name, $cfg := $raw -}}
+  {{- if hasKey $cfg "url" -}}
+    {{- $_ := set $opencodeMcp $name (dict "type" "remote" "url" $cfg.url "enabled" true) -}}
+  {{- else -}}
+    {{- $cmd := list $cfg.command -}}
+    {{- if hasKey $cfg "args" -}}
+      {{- $cmd = concat $cmd $cfg.args -}}
+    {{- end -}}
+    {{- $entry := dict "type" "local" "command" $cmd "enabled" true -}}
+    {{- if hasKey $cfg "env" -}}
+      {{- $_ := set $entry "environment" $cfg.env -}}
+    {{- end -}}
+    {{- $_ := set $opencodeMcp $name $entry -}}
+  {{- end -}}
+{{- end -}}
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "reviewer": {
+      "description": "Pure chat mode: no tool calls and no bulky system prompt.",
+      "system": "You are a helpful assistant.",
+      "permissions": [
+        { "action": "edit*", "resource": "*", "effect": "allow" },
+      ]
+    },
+  },
+  "mcp": {{ $opencodeMcp | toPrettyJson | indent 2 | trim }}
+}
